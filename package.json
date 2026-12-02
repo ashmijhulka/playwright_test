@@ -1,0 +1,21 @@
+{
+  "name": "playwright_obsqura",
+  "version": "1.0.0",
+  "type":"module",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.9.0",
+    "@playwright/test": "^1.64.1",
+    "@types/node": "^26.6.5",
+    "allure": "^3.22.1",
+    "allure-playwright": "^3.14.0"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
